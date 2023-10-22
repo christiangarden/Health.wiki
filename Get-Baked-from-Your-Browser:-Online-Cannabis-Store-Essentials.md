@@ -1,4 +1,5 @@
 In recent years, the cannabis industry has significantly shifted from traditional brick-and-mortar dispensaries to online cannabis stores. This transition has made it more convenient for enthusiasts and patients to access their favourite cannabis products. Whether you're a seasoned cannabis connoisseur or a newbie looking to explore the world of weed, online cannabis stores offer many options and resources. In this blog post, we'll explore the essentials of online cannabis stores to help you make informed and responsible choices.
+![Cannabis Store](https://saveoncannabis.com/wp-content/uploads/2023/08/canada-online-cannabis-dispensaries-guide.jpeg)
 ## A Vast Selection of Products
 One of the key advantages of shopping for cannabis online is the immense variety of products available. From classic flower strains and pre-rolled joints to edibles, concentrates, and topicals, you can find nearly every cannabis product imaginable. This extensive selection allows you to tailor your cannabis experience to your needs and preferences.
 ## Detailed Product Information
